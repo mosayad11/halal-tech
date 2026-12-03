@@ -1,4 +1,4 @@
-const CACHE_NAME = "halal-tech-v12";
+const CACHE_NAME = "halal-tech-v13";
 
 const BASE_PATH = "/halal-tech/";
 
