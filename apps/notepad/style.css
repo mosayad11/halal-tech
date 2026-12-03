@@ -92,8 +92,7 @@ body {
 
     padding: 25px;
 
-    background:
-        #10131a;
+    background: linear-gradient( 90deg, #10131a, #1d0067);
 
     color: white;
 
@@ -105,4 +104,29 @@ body {
 
     line-height: 1.6;
 
+}
+
+#dark-theme{
+    border: 2px white;
+    border-radius: 90px;
+    background: linear-gradient( 90deg, #10131a, #1d0067);
+    padding: 10px;
+    cursor: pointer;
+}
+
+#light-theme{
+    border: 2px #000;
+    border-radius: 90px;
+    background: linear-gradient( 90deg, #ffffff, #b091ff);
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+#dark-theme:hover{
+    background: #190251;
+}
+
+#light-theme:hover{
+    background: #ded2ff;
 }

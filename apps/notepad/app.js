@@ -39,6 +39,22 @@ document
         save
     );
 
+document
+    .getElementById('dark-theme')
+    .addEventListener(
+        'click', () => {
+        editor.style.background = 'linear-gradient( 90deg, #10131a, #1d0067)'
+        editor.style.color = '#fff'
+    });
+
+document
+    .getElementById('light-theme')
+    .addEventListener(
+        'click', () => {
+        editor.style.background = "linear-gradient( 90deg, #ffffff, #b091ff)"
+        editor.style.color = "#000"
+    });
+
 
 document
     .getElementById('new-button')
