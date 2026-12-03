@@ -30,15 +30,6 @@ const APPS = [
         pinned: true
     },
 
-    {
-        id: 'notepad',
-        name: 'Notepad',
-        icon: 'assets/icons/notepad.png',
-        category: 'Productivity',
-        path: 'apps/notepad/index.html',
-        desktop: false,
-        pinned: true
-    },
 
     {
         id: 'store',
@@ -57,16 +48,6 @@ const APPS = [
         category: 'Internet',
         path: 'https://mosayad11.github.io',
         desktop: true,
-        pinned: true
-    },
-
-    {
-        id: 'calculator',
-        name: 'Calculator',
-        icon: 'assets/icons/calculator.png',
-        category: 'Utilities',
-        path: 'apps/calculator/index.html',
-        desktop: false,
         pinned: true
     },
 
@@ -128,7 +109,27 @@ const APPS = [
         path: 'https://haramblur.com/',
         desktop: true,
         pinned: false
-    }
+    },
+
+    {
+        id: 'calculator',
+        name: 'Calculator',
+        icon: 'assets/icons/calculator.png',
+        category: 'Utilities',
+        path: 'apps/calculator/index.html',
+        desktop: false,
+        pinned: true
+    },
+
+    {
+        id: 'notepad',
+        name: 'Notepad',
+        icon: 'assets/icons/notepad.png',
+        category: 'Productivity',
+        path: 'apps/notepad/index.html',
+        desktop: true,
+        pinned: false
+    },
 
 ];
 /* =========================================================
